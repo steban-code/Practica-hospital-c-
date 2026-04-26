@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\c #\practica c #\bin\Debug\net10.0\practica c #.exe
+C:\Users\Admin\Desktop\c #\practica c #\bin\Debug\net10.0\practica c #.deps.json
+C:\Users\Admin\Desktop\c #\practica c #\bin\Debug\net10.0\practica c #.runtimeconfig.json
+C:\Users\Admin\Desktop\c #\practica c #\bin\Debug\net10.0\practica c #.dll
+C:\Users\Admin\Desktop\c #\practica c #\bin\Debug\net10.0\practica c #.pdb
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.AssemblyInfo.cs
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.dll
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\refint\practica c #.dll
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.pdb
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\practica c #.genruntimeconfig.cache
+C:\Users\Admin\Desktop\c #\practica c #\obj\Debug\net10.0\ref\practica c #.dll
